@@ -1,5 +1,7 @@
 # Print("Hello World! 👋")
 
+<img width="480" height="152" alt="Dino_non-birthday_version" src="https://github.com/user-attachments/assets/d0f53d75-96c7-432f-844e-0bfe2d81974e" />
+
 ## About Me
 I am a Computer Engineering student focusing on the development and maintenance of systems, APIs and web applications. I volunteer on the backend of the Artificial Intelligence Laboratory (LIA) and the Huawei ICT Academy at IFCE, developing projects with Python, FastAPI, and PostgreSQL. I have knowledge of API integration, testing, and technical documentation, as well as practical projects that demonstrate the ability to implement features and make fixes and improvements.
 
