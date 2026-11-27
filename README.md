@@ -10,7 +10,7 @@ I am a Computer Engineering student focusing on the development and maintenance 
 
 ## GitHub Stats
 <img alt="My Stats" align="Center" width="47%" src="https://github-readme-stats.vercel.app/api?username=andreary1&show_icons=true&theme=tokyonight"/>
-<img alt="My Most Used Languages" align="Center" width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreary1&theme=tokyonight&hide=ShaderLab,HTML,HLSL,CSS,CMake&layout=donut-vertical&exclude_repo=automata-lab,crazy-alloy-revival,andreary1.github.io"/>
+<img alt="My Most Used Languages" align="Center" width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreary1&theme=tokyonight&hide=ShaderLab,HTML,HLSL,CSS,CMake&layout=donut-vertical&exclude_repo=DontTrustYourLuck,automata-lab,crazy-alloy-revival,nasa-space-apps-26,andreary1.github.io"/>
 
 
 ## What I'm Working On
